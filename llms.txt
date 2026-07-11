@@ -1,0 +1,39 @@
+# Kawin (Trần Cao Quyền)
+
+> Vietnam-based Software Engineer specializing in backend development (Kotlin, Java, C#/.NET, Node.js, Python), AI/LLM integration (RAG, LangChain/LangGraph, multi-agent systems, knowledge graphs), and DevOps automation. Formerly built large-scale financial data systems for UBS and Credit Suisse via TMA Solutions. Creator of the open-source projects PerfectRAG and AI Outsourcing Studio.
+
+Also known as: Kawin, Tran Cao Quyen. Based in Ho Chi Minh City, Vietnam.
+Contact: caoquyen.se@gmail.com · https://www.linkedin.com/in/tcaoquyen · https://github.com/Caoquyen1913
+Website: https://caoquyen1913.github.io/ (English) · https://caoquyen1913.github.io/vi/ (Vietnamese)
+
+## Summary
+
+Trần Cao Quyền (alias "Kawin") is a Software Engineer with 3+ years of professional experience. His core strengths are:
+
+- Backend engineering: Kotlin, Java, C#/.NET 7, Node.js/Express, Python (FastAPI); frameworks Spring Boot, Quarkus, HTTP4K.
+- AI/LLM systems: Retrieval-Augmented Generation (RAG), LangChain, LangGraph, multi-agent architectures, knowledge graphs (R-GCN, DistMult), vector databases (Milvus, Qdrant), OpenAI and Ollama.
+- Data & infrastructure: MongoDB, MSSQL, OracleDB, InfluxDB, Elasticsearch, Kafka, Docker (Swarm/Compose), Nginx, OpenShift, GitLab CI/CD.
+
+## Experience
+
+- UBS & Credit Suisse — Backend Developer (via TMA Solutions), 2022–2024. Built "Superfly" (centralized collection of stock, bond and mutual-fund data from VDPS, Bloomberg, Fundlab; Kotlin, HTTP4K, MongoDB, Elasticsearch, Kafka, Docker, OpenShift) and "Rainbow" (bond data processing, classification and pricing; Kotlin, C#, Quarkus, .NET, MSSQL).
+- SUMVIET — Backend Developer, 2021–2022. Built a pawn-service platform (valuation, order tracking, liquidation) with TypeScript, Node.js, Express, Firebase, MongoDB.
+- Awards: Star Performer (Team) at Credit Suisse Q4 2022; Star Performer (Individual) at UBS Q1 2024.
+- Education: Ho Chi Minh City University of Technology and Education — Software Technology.
+
+## Open-source projects
+
+- [PerfectRAG](https://github.com/Caoquyen1913/perfectrag): A RAG (Retrieval-Augmented Generation) scaffolder and embedded Python library (Apache-2.0). Generates a complete, production-ready RAG stack with hardware detection (CPU/GPU/Apple Silicon, VRAM tiers), an interactive use-case wizard (Q&A, GraphRAG, agents, code intelligence), seven configurable RAG backbones (RAGFlow, LightRAG, Dify, R2R, Onyx, and others), advanced retrieval techniques (contextual retrieval, query expansion, corrective RAG), an extensible decorator system (@inject, @tool, @transform, @skill), MCP server support, and multiple deployment options (Docker, Helm, Fly.io, Railway). Built with Python, FastAPI, Qdrant, Ollama and a Next.js UI. Tagline: "Built for people who want a working RAG stack, not a weekend of YAML."
+- [AI Outsourcing Studio](https://github.com/Caoquyen1913/ai-outsourcing-studio): A Claude Code extension (JavaScript, Node.js ≥18, distributed via npm) that simulates a full software company with nine specialized AI subagents — CEO, BA/PO, Designer, CTO, DBA, Ops, Developer, QA and Devil's Advocate. From a one-line idea, the agents autonomously design, build, test and ship a working web application, with dashboard commands (/aos:board, /aos:tasks, /aos:standup), mandatory debate cycles and bug-loop verification before shipping.
+
+## Featured professional projects
+
+- Multi-tenant GenAI Platform: AI platform supporting the full software-development lifecycle — API integration, client-specific knowledge bases, custom embeddings, optional model integration (OpenAI, Llama 2, Mistral). Python, LangChain, FastAPI, Milvus, Ollama.
+- PCN System: DDI contractor-management platform integrating BlueCat, with Natural Language → JSON conversion and AI-driven workflow suggestions; TORUS, ClearSky, PowerDNS.
+- AI Insight Generation: Knowledge-graph and multi-agent system using R-GCN, DistMult, LangGraph and Trino.
+- eKYC Authentication: Automated identity verification from CCCD/ID cards (Python, FastAPI, OpenCV).
+
+## Pages
+
+- https://caoquyen1913.github.io/ — Portfolio (English)
+- https://caoquyen1913.github.io/vi/ — Portfolio (Vietnamese)

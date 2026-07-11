@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kawin (Trần Cao Quyền) — Software Engineer · AI/LLM & Backend</title>
+
+  <!-- Primary SEO -->
+  <meta name="description" content="Kawin (Trần Cao Quyền) is a Vietnam-based Software Engineer specializing in backend development (Kotlin, Java, .NET), AI/LLM integration (RAG, LangGraph, multi-agent systems), and DevOps automation. Ex-UBS / Credit Suisse. Creator of PerfectRAG and AI Outsourcing Studio." />
+  <meta name="keywords" content="Kawin, Trần Cao Quyền, Tran Cao Quyen, Software Engineer, Backend Developer, AI Engineer, LLM Integration, RAG, LangGraph, Multi-agent, Kotlin, Java, .NET, DevOps, Vietnam, PerfectRAG, AI Outsourcing Studio" />
+  <meta name="author" content="Kawin (Trần Cao Quyền)" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://caoquyen1913.github.io/" />
+  <link rel="alternate" hreflang="en" href="https://caoquyen1913.github.io/" />
+  <link rel="alternate" hreflang="vi" href="https://caoquyen1913.github.io/vi/" />
+  <link rel="alternate" hreflang="x-default" href="https://caoquyen1913.github.io/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Kawin (Trần Cao Quyền) — Software Engineer · AI/LLM & Backend" />
+  <meta property="og:description" content="Backend & AI/LLM engineer from Vietnam. Ex-UBS / Credit Suisse. Creator of PerfectRAG and AI Outsourcing Studio." />
+  <meta property="og:url" content="https://caoquyen1913.github.io/" />
+  <meta property="og:image" content="https://caoquyen1913.github.io/assets/img/og-image.svg" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="vi_VN" />
+  <meta property="profile:first_name" content="Quyền" />
+  <meta property="profile:last_name" content="Trần Cao" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kawin (Trần Cao Quyền) — Software Engineer · AI/LLM & Backend" />
+  <meta name="twitter:description" content="Backend & AI/LLM engineer. Creator of PerfectRAG and AI Outsourcing Studio." />
+  <meta name="twitter:image" content="https://caoquyen1913.github.io/assets/img/og-image.svg" />
+
+  <!-- Icons & manifest -->
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#070b14" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <!-- ================= Structured data (SEO + GEO) ================= -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://caoquyen1913.github.io/#person",
+        "name": "Trần Cao Quyền",
+        "alternateName": ["Kawin", "Tran Cao Quyen"],
+        "givenName": "Quyền",
+        "familyName": "Trần Cao",
+        "jobTitle": "Software Engineer — Backend & AI/LLM Integration",
+        "description": "Software Engineer specializing in backend development, AI/LLM integration (RAG, multi-agent systems) and DevOps automation.",
+        "url": "https://caoquyen1913.github.io/",
+        "image": "https://caoquyen1913.github.io/assets/img/og-image.svg",
+        "email": "mailto:caoquyen.se@gmail.com",
+        "telephone": "+84987513566",
+        "nationality": "Vietnamese",
+        "address": { "@type": "PostalAddress", "addressCountry": "VN", "addressLocality": "Ho Chi Minh City" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Ho Chi Minh City University of Technology and Education" },
+        "knowsLanguage": ["en", "vi", "ja"],
+        "knowsAbout": [
+          "Backend Development", "Kotlin", "Java", "C#", ".NET", "Python", "TypeScript",
+          "AI/LLM Integration", "Retrieval-Augmented Generation", "LangChain", "LangGraph",
+          "Multi-agent Systems", "Knowledge Graphs", "R-GCN", "Vector Databases", "Milvus", "Qdrant",
+          "Microservices", "Docker", "Kubernetes", "OpenShift", "Kafka", "Elasticsearch",
+          "DevOps", "CI/CD", "System Design"
+        ],
+        "sameAs": [
+          "https://github.com/Caoquyen1913",
+          "https://www.linkedin.com/in/tcaoquyen"
+        ],
+        "worksFor": { "@type": "Organization", "name": "Independent / Open Source" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://caoquyen1913.github.io/#website",
+        "url": "https://caoquyen1913.github.io/",
+        "name": "Kawin (Trần Cao Quyền) — Portfolio",
+        "inLanguage": ["en", "vi"],
+        "about": { "@id": "https://caoquyen1913.github.io/#person" },
+        "publisher": { "@id": "https://caoquyen1913.github.io/#person" }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://caoquyen1913.github.io/#projects",
+        "name": "Open-source projects by Trần Cao Quyền",
+        "itemListElement": [
+          {
+            "@type": "SoftwareSourceCode",
+            "position": 1,
+            "name": "PerfectRAG",
+            "description": "A RAG (Retrieval-Augmented Generation) scaffolder and Python library that generates production-ready RAG systems with hardware detection, seven configurable backbones, advanced retrieval (contextual retrieval, query expansion, corrective RAG) and multiple deployment targets.",
+            "codeRepository": "https://github.com/Caoquyen1913/perfectrag",
+            "programmingLanguage": ["Python", "TypeScript"],
+            "license": "https://www.apache.org/licenses/LICENSE-2.0",
+            "author": { "@id": "https://caoquyen1913.github.io/#person" }
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "position": 2,
+            "name": "AI Outsourcing Studio",
+            "description": "A Claude Code extension that simulates a full software company with nine specialized AI subagents (CEO, PO, Designer, CTO, DBA, Ops, Developer, QA, Devil's Advocate) that autonomously design, build, test and ship a web app from a one-line idea.",
+            "codeRepository": "https://github.com/Caoquyen1913/ai-outsourcing-studio",
+            "programmingLanguage": ["JavaScript"],
+            "author": { "@id": "https://caoquyen1913.github.io/#person" }
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://caoquyen1913.github.io/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who is Kawin (Trần Cao Quyền)?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Kawin (Trần Cao Quyền) is a Vietnam-based Software Engineer specializing in backend development (Kotlin, Java, .NET), AI/LLM integration (RAG, LangGraph, multi-agent systems) and DevOps automation. He previously built large-scale financial data systems for UBS and Credit Suisse via TMA Solutions." }
+          },
+          {
+            "@type": "Question",
+            "name": "What does Trần Cao Quyền specialize in?",
+            "acceptedAnswer": { "@type": "Answer", "text": "He specializes in backend engineering (Kotlin, Java, C#/.NET, Node.js), AI/LLM systems including Retrieval-Augmented Generation (RAG), LangChain/LangGraph pipelines, multi-agent architectures and knowledge graphs (R-GCN, DistMult), plus DevOps automation with Docker, Kafka, Elasticsearch and CI/CD." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is PerfectRAG?",
+            "acceptedAnswer": { "@type": "Answer", "text": "PerfectRAG is an open-source RAG scaffolder and Python library created by Trần Cao Quyền. It generates a complete, production-ready Retrieval-Augmented Generation stack with hardware detection, an interactive use-case wizard, seven configurable RAG backbones, advanced retrieval techniques and multiple deployment options — built for people who want a working RAG stack, not a weekend of YAML." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is AI Outsourcing Studio?",
+            "acceptedAnswer": { "@type": "Answer", "text": "AI Outsourcing Studio is an open-source Claude Code extension by Trần Cao Quyền that simulates a full software company using nine specialized AI subagents. From a single one-line idea, the agents autonomously design, build, test and ship a working web application." }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I contact Trần Cao Quyền?",
+            "acceptedAnswer": { "@type": "Answer", "text": "You can reach Kawin (Trần Cao Quyền) by email at caoquyen.se@gmail.com, on LinkedIn at linkedin.com/in/tcaoquyen, or on GitHub at github.com/Caoquyen1913." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="/" aria-label="Kawin — home">
+        <span class="logo">TQ</span>
+        <span>Kawin<small>Trần Cao Quyền</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="navlink" href="#about">About</a>
+        <a class="navlink" href="#skills">Skills</a>
+        <a class="navlink" href="#experience">Experience</a>
+        <a class="navlink" href="#projects">Projects</a>
+        <a class="navlink" href="#faq">FAQ</a>
+        <a class="navlink" href="#contact">Contact</a>
+        <div class="lang-switch" aria-label="Language">
+          <a href="/" class="active" hreflang="en">EN</a>
+          <a href="/vi/" hreflang="vi">VI</a>
+        </div>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero container" id="home">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow reveal">Software Engineer · Vietnam</p>
+          <h1 class="reveal">Hi, I'm Kawin<br /><span class="text-grad">Trần Cao Quyền</span></h1>
+          <p class="role reveal">Backend Developer &amp; AI/LLM Integration Engineer<br />
+            <span>RAG · Multi-agent Systems · DevOps Automation</span></p>
+          <p class="lead reveal">
+            I build reliable backend systems and production-grade AI. My work spans large-scale
+            financial data platforms for <strong>UBS</strong> and <strong>Credit Suisse</strong>,
+            multi-tenant GenAI platforms, and open-source RAG &amp; multi-agent tooling.
+          </p>
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-primary">View Projects →</a>
+            <a href="https://github.com/Caoquyen1913" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+            <a href="/assets/Kawin-Tran-Cao-Quyen-Resume.pdf" class="btn btn-outline">Résumé (PDF)</a>
+          </div>
+          <div class="hero-stats reveal">
+            <div class="stat"><b class="text-grad">3+</b><span>Years engineering</span></div>
+            <div class="stat"><b class="text-grad">2</b><span>Open-source tools</span></div>
+            <div class="stat"><b class="text-grad">UBS/CS</b><span>Enterprise clients</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="terminal">
+            <div class="terminal-bar"><i></i><i></i><i></i><span>whoami.sh</span></div>
+<pre><span class="c"># profile.json</span>
+{
+  <span class="k">"name"</span>:   <span class="s">"Trần Cao Quyền"</span>,
+  <span class="k">"alias"</span>:  <span class="s">"Kawin"</span>,
+  <span class="k">"role"</span>:   <span class="s">"Backend + AI/LLM"</span>,
+  <span class="k">"stack"</span>:  [<span class="v">"Kotlin"</span>, <span class="v">"Java"</span>, <span class="v">".NET"</span>,
+             <span class="v">"Python"</span>, <span class="v">"LangGraph"</span>],
+  <span class="k">"focus"</span>:  <span class="s">"RAG · multi-agent"</span>,
+  <span class="k">"ships"</span>:  <span class="s">"PerfectRAG, AOS"</span>
+}</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">01 — About</p>
+          <h2>Engineer across <span class="text-grad">backend, AI, and infrastructure</span></h2>
+          <p>From financial data platforms to GenAI systems and knowledge graphs.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-body reveal">
+            <p>
+              I'm a versatile <strong>Software Engineer</strong> with a background in backend development,
+              financial data systems, and AI/ML. I've built robust systems for large financial institutions
+              such as <strong>UBS</strong> and <strong>Credit Suisse</strong>, and developed multi-tenant
+              GenAI platforms serving the full software-development lifecycle.
+            </p>
+            <p>
+              Today I focus on <strong>DDI systems</strong>, <strong>AI chatbots</strong>,
+              <strong>insight-generation models</strong>, and <strong>multi-agent architectures</strong> —
+              combining Retrieval-Augmented Generation, knowledge graphs (R-GCN, DistMult), and LangGraph
+              pipelines. Beyond code, I bring strong system design, business analysis, and cloud/on-premise
+              deployment skills.
+            </p>
+            <div class="card" style="margin-top:8px">
+              <div class="about-body" style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+                <div>
+                  <h4 class="eyebrow" style="margin-bottom:6px">Short-term goal</h4>
+                  <p style="color:var(--text)">Senior Software Engineer / Senior Backend Developer</p>
+                </div>
+                <div>
+                  <h4 class="eyebrow" style="margin-bottom:6px">Long-term goal</h4>
+                  <p style="color:var(--text)">Technical Leader &amp; AI Engineer — Embedding, RAG, R-GCN, Knowledge Graphs</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="fact-list reveal">
+            <div class="card fact">
+              <h4>Education</h4>
+              <p>HCMC University of Technology &amp; Education</p>
+              <p>Major: Software Technology</p>
+            </div>
+            <div class="card fact">
+              <h4>Languages</h4>
+              <p>English (Professional) · Japanese · Vietnamese (Native)</p>
+            </div>
+            <div class="card fact">
+              <h4>Awards</h4>
+              <p>★ Star Performer — Team, Credit Suisse (Q4 2022)</p>
+              <p>★ Star Performer — Individual, UBS (Q1 2024)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">02 — Skills</p>
+          <h2>Technical <span class="text-grad">expertise</span></h2>
+        </div>
+        <div class="skills-grid">
+          <div class="card skill-cat reveal"><h3><span class="ic">💻</span>Languages</h3>
+            <div class="chips"><span class="chip">Kotlin</span><span class="chip">Java</span><span class="chip">C#</span><span class="chip">Python</span><span class="chip">TypeScript</span><span class="chip">.NET 7</span><span class="chip">Bash</span></div>
+          </div>
+          <div class="card skill-cat reveal"><h3><span class="ic">⚙️</span>Backend &amp; Frameworks</h3>
+            <div class="chips"><span class="chip">Spring Boot</span><span class="chip">Quarkus</span><span class="chip">HTTP4K</span><span class="chip">Node.js / Express</span><span class="chip">FastAPI</span><span class="chip">.NET Web API</span></div>
+          </div>
+          <div class="card skill-cat reveal"><h3><span class="ic">🧠</span>AI &amp; Machine Learning</h3>
+            <div class="chips"><span class="chip">RAG</span><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">R-GCN</span><span class="chip">DistMult</span><span class="chip">OpenAI / Ollama</span><span class="chip">Milvus</span><span class="chip">Qdrant</span></div>
+          </div>
+          <div class="card skill-cat reveal"><h3><span class="ic">🗄️</span>Databases</h3>
+            <div class="chips"><span class="chip">MongoDB</span><span class="chip">MSSQL</span><span class="chip">OracleDB</span><span class="chip">InfluxDB</span><span class="chip">Elasticsearch</span></div>
+          </div>
+          <div class="card skill-cat reveal"><h3><span class="ic">🚀</span>DevOps &amp; Cloud</h3>
+            <div class="chips"><span class="chip">Docker Swarm / Compose</span><span class="chip">Nginx</span><span class="chip">GitLab CI/CD</span><span class="chip">OpenShift</span><span class="chip">Kafka</span></div>
+          </div>
+          <div class="card skill-cat reveal"><h3><span class="ic">🎯</span>Core</h3>
+            <div class="chips"><span class="chip">System Design</span><span class="chip">Problem Solving</span><span class="chip">Team Leadership</span><span class="chip">Mentoring</span><span class="chip">Research</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">03 — Experience</p>
+          <h2>Work <span class="text-grad">experience</span></h2>
+        </div>
+        <div class="timeline" style="max-width:860px">
+          <div class="tl-item reveal">
+            <div class="tl-head">
+              <div>
+                <h3>UBS · Credit Suisse — via TMA Solutions</h3>
+                <p class="role">Backend Developer</p>
+              </div>
+              <span class="tl-period">2022 – 2024</span>
+            </div>
+            <p class="tl-desc">Large-scale financial data systems: centralized data collection and bond data processing.</p>
+            <div class="subproj">
+              <div>
+                <b>Superfly</b>
+                <p>Centralized collection of stock, bond and mutual-fund data from VDPS, Bloomberg and Fundlab; classified and grouped product information by sector.</p>
+                <span class="stack">Kotlin · HTTP4K · MongoDB · Elasticsearch · Kafka · Docker · OpenShift · GitLab CI/CD</span>
+              </div>
+              <div>
+                <b>Rainbow</b>
+                <p>Bond data processing &amp; analysis system: data collection, classification, pricing modules and business-report updates.</p>
+                <span class="stack">Kotlin · C# · Quarkus · .NET · MSSQL</span>
+              </div>
+            </div>
+          </div>
+          <div class="tl-item reveal">
+            <div class="tl-head">
+              <div>
+                <h3>SUMVIET — Pawn Service</h3>
+                <p class="role">Backend Developer</p>
+              </div>
+              <span class="tl-period">2021 – 2022</span>
+            </div>
+            <p class="tl-desc">Built a pawn-service platform with valuation, order tracking and product liquidation.</p>
+            <div class="subproj">
+              <div>
+                <b>Pawn Platform</b>
+                <p>APIs for valuation, liquidation and order tracking.</p>
+                <span class="stack">TypeScript · Node.js · Express · Firebase · MongoDB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">04 — Projects</p>
+          <h2>Open source &amp; <span class="text-grad">featured work</span></h2>
+          <p>Tools I've built in the open, plus selected professional projects.</p>
+        </div>
+        <div class="proj-grid">
+
+          <!-- Open source: PerfectRAG -->
+          <article class="card proj-card reveal">
+            <div class="top"><span class="badge oss">● Open Source</span><span class="repo-stat">Python · Apache-2.0</span></div>
+            <h3>PerfectRAG</h3>
+            <p class="sub">RAG scaffolder &amp; Python library</p>
+            <p>Generates a complete, production-ready Retrieval-Augmented Generation stack. Hardware detection (CPU/GPU/Apple Silicon), an interactive use-case wizard, seven configurable RAG backbones, and advanced retrieval (contextual retrieval, query expansion, corrective RAG). <em>"A working RAG stack, not a weekend of YAML."</em></p>
+            <div class="tags"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Qdrant</span><span class="chip">Ollama</span><span class="chip">Docker</span><span class="chip">MCP</span></div>
+            <div class="links"><a href="https://github.com/Caoquyen1913/perfectrag" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+          </article>
+
+          <!-- Open source: AI Outsourcing Studio -->
+          <article class="card proj-card reveal">
+            <div class="top"><span class="badge oss">● Open Source</span><span class="repo-stat">JavaScript</span></div>
+            <h3>AI Outsourcing Studio</h3>
+            <p class="sub">Multi-agent Claude Code extension</p>
+            <p>Simulates a full software company with nine specialized AI subagents — CEO, PO, Designer, CTO, DBA, Ops, Developer, QA and Devil's Advocate. From a one-line idea, the agents autonomously design, build, test and ship a working web app, with debate cycles and bug-loop verification before release.</p>
+            <div class="tags"><span class="chip">JavaScript</span><span class="chip">Node.js ≥18</span><span class="chip">Multi-agent</span><span class="chip">Claude Code</span><span class="chip">npm</span></div>
+            <div class="links"><a href="https://github.com/Caoquyen1913/ai-outsourcing-studio" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+          </article>
+
+          <!-- Featured work -->
+          <article class="card proj-card reveal">
+            <div class="top"><span class="badge feat">★ Featured</span></div>
+            <h3>Multi-tenant GenAI Platform</h3>
+            <p class="sub">AI platform for software development</p>
+            <p>Multi-tenant AI platform supporting the full software-development lifecycle: API integration for web apps, client-specific knowledge bases, custom embeddings, and optional model integration (OpenAI, Llama 2, Mistral).</p>
+            <div class="tags"><span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">FastAPI</span><span class="chip">Milvus</span><span class="chip">Ollama</span></div>
+          </article>
+
+          <article class="card proj-card reveal">
+            <div class="top"><span class="badge feat">★ Featured</span></div>
+            <h3>PCN System</h3>
+            <p class="sub">DDI contractor management platform</p>
+            <p>Platform for customers to interact with BlueCat systems: Natural Language → JSON conversion, AI-driven workflow suggestions, and integration with TORUS, ClearSky and PowerDNS.</p>
+            <div class="tags"><span class="chip">BlueCat</span><span class="chip">Docker Swarm</span><span class="chip">AI / LLM</span><span class="chip">NLP</span></div>
+          </article>
+
+          <article class="card proj-card reveal">
+            <div class="top"><span class="badge feat">★ Featured</span></div>
+            <h3>AI Insight Generation</h3>
+            <p class="sub">Knowledge graph &amp; multi-agent</p>
+            <p>Advanced AI system using R-GCN and DistMult for knowledge embedding and clustering, a LangGraph multi-agent pipeline, and Trino integration for data querying and visualization.</p>
+            <div class="tags"><span class="chip">R-GCN</span><span class="chip">LangGraph</span><span class="chip">Trino</span><span class="chip">Multi-agent</span></div>
+          </article>
+
+          <article class="card proj-card reveal">
+            <div class="top"><span class="badge">eKYC</span></div>
+            <h3>eKYC Authentication</h3>
+            <p class="sub">Automated identity verification</p>
+            <p>Automated identity verification from CCCD / ID cards — document image processing and identity matching.</p>
+            <div class="tags"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">OpenCV</span></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">05 — FAQ</p>
+          <h2>Frequently asked <span class="text-grad">questions</span></h2>
+        </div>
+        <div class="faq reveal">
+          <details open>
+            <summary>Who is Kawin (Trần Cao Quyền)?</summary>
+            <p>Kawin (Trần Cao Quyền) is a Vietnam-based Software Engineer specializing in backend development (Kotlin, Java, .NET), AI/LLM integration (RAG, LangGraph, multi-agent systems) and DevOps automation. He previously built large-scale financial data systems for UBS and Credit Suisse via TMA Solutions.</p>
+          </details>
+          <details>
+            <summary>What does Trần Cao Quyền specialize in?</summary>
+            <p>Backend engineering (Kotlin, Java, C#/.NET, Node.js) and AI/LLM systems — including Retrieval-Augmented Generation (RAG), LangChain/LangGraph pipelines, multi-agent architectures and knowledge graphs (R-GCN, DistMult) — plus DevOps automation with Docker, Kafka, Elasticsearch and CI/CD.</p>
+          </details>
+          <details>
+            <summary>What is PerfectRAG?</summary>
+            <p>PerfectRAG is an open-source RAG scaffolder and Python library created by Trần Cao Quyền. It generates a complete, production-ready Retrieval-Augmented Generation stack with hardware detection, an interactive use-case wizard, seven configurable RAG backbones, advanced retrieval techniques and multiple deployment options — "built for people who want a working RAG stack, not a weekend of YAML."</p>
+          </details>
+          <details>
+            <summary>What is AI Outsourcing Studio?</summary>
+            <p>AI Outsourcing Studio is an open-source Claude Code extension by Trần Cao Quyền that simulates a full software company using nine specialized AI subagents. From a single one-line idea, the agents autonomously design, build, test and ship a working web application.</p>
+          </details>
+          <details>
+            <summary>How can I contact Trần Cao Quyền?</summary>
+            <p>By email at <a href="mailto:caoquyen.se@gmail.com" style="color:var(--primary)">caoquyen.se@gmail.com</a>, on LinkedIn at <a href="https://www.linkedin.com/in/tcaoquyen" target="_blank" rel="noopener" style="color:var(--primary)">linkedin.com/in/tcaoquyen</a>, or on GitHub at <a href="https://github.com/Caoquyen1913" target="_blank" rel="noopener" style="color:var(--primary)">github.com/Caoquyen1913</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== CONTACT / FOOTER ===================== -->
+  <footer class="section contact" id="contact">
+    <div class="container">
+      <div class="section-head center reveal" style="margin-bottom:24px">
+        <p class="eyebrow">06 — Contact</p>
+        <h2>Let's <span class="text-grad">build</span> something</h2>
+        <p>Open to backend, AI/LLM and platform engineering opportunities.</p>
+      </div>
+      <a href="mailto:caoquyen.se@gmail.com" class="btn btn-primary reveal">Get in touch →</a>
+      <div class="contact-links reveal">
+        <a href="mailto:caoquyen.se@gmail.com">✉ caoquyen.se@gmail.com</a>
+        <a href="https://www.linkedin.com/in/tcaoquyen" target="_blank" rel="noopener">in LinkedIn</a>
+        <a href="https://github.com/Caoquyen1913" target="_blank" rel="noopener">⌥ GitHub</a>
+        <a href="tel:+84987513566">☎ +84 987 513 566</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© <span id="year">2026</span> Kawin (Trần Cao Quyền). Built as a static, SEO &amp; GEO-optimized site · <a href="/vi/" style="color:var(--text-dim)">Tiếng Việt</a></div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
