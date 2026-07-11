@@ -1,6 +1,6 @@
 # Kawin (Trần Cao Quyền)
 
-> Vietnam-based Software Engineer specializing in backend development (Kotlin, Java, C#/.NET, Node.js, Python), AI/LLM integration (RAG, LangChain/LangGraph, multi-agent systems, knowledge graphs), and DevOps automation. Formerly built large-scale financial data systems for UBS and Credit Suisse via TMA Solutions. Creator of the open-source projects PerfectRAG and AI Outsourcing Studio.
+> Vietnam-based AI & Data Platform Engineer with 4+ years of experience building production systems in banking, financial data, and GenAI. Designs end-to-end AI systems (LLM pipelines, RAG, SQL-based retrieval, multi-agent workflows) and big-data platforms (Spark, Trino, Kafka, NiFi) handling up to hundreds of millions of records. Currently an AI Engineer at Kafi Securities; previously led AI and data engineering teams at TMA Solutions for 4+ years. Creator of the open-source projects PerfectRAG and AI Outsourcing Studio.
 
 Also known as: Kawin, Tran Cao Quyen. Based in Ho Chi Minh City, Vietnam.
 Contact: caoquyen.se@gmail.com · https://www.linkedin.com/in/tcaoquyen · https://github.com/Caoquyen1913
@@ -8,30 +8,40 @@ Website: https://caoquyen1913.github.io/ (English) · https://caoquyen1913.githu
 
 ## Summary
 
-Trần Cao Quyền (alias "Kawin") is a Software Engineer with 3+ years of professional experience. His core strengths are:
+Trần Cao Quyền (alias "Kawin") is an AI & Data Platform Engineer with 4+ years of professional experience. He is currently an AI Engineer at Kafi Securities (Chứng Khoán Kafi); for 4+ years before that he was a Software Engineering Team Lead at TMA Solutions. Core strengths:
 
-- Backend engineering: Kotlin, Java, C#/.NET 7, Node.js/Express, Python (FastAPI); frameworks Spring Boot, Quarkus, HTTP4K.
-- AI/LLM systems: Retrieval-Augmented Generation (RAG), LangChain, LangGraph, multi-agent architectures, knowledge graphs (R-GCN, DistMult), vector databases (Milvus, Qdrant), OpenAI and Ollama.
-- Data & infrastructure: MongoDB, MSSQL, OracleDB, InfluxDB, Elasticsearch, Kafka, Docker (Swarm/Compose), Nginx, OpenShift, GitLab CI/CD.
+- AI / LLM systems: LLM pipelines, Retrieval-Augmented Generation (RAG), SQL-based retrieval, multi-agent workflows (LangGraph, LangChain), prompt engineering, embeddings. Models: OpenAI, Gemini, DeepSeek, Llama 2, Mistral, Ollama.
+- Machine learning: AutoGluon, tabular ML, model evaluation, ML-driven pricing models.
+- Data engineering & big data: Apache Spark, Trino, Hive, DuckDB, Apache NiFi, Apache Kafka, MinIO, Superset; ETL pipelines, data modeling, ingestion; datasets up to 500M records.
+- Backend & distributed systems: Java, Python, Kotlin, C#, TypeScript; Spring Boot, FastAPI, Flask, HTTP4K, .NET Core, Express.js; microservices and event-driven architecture.
+- Vector databases: Milvus, Qdrant. Databases: PostgreSQL, MSSQL, MongoDB, Oracle.
+- DevOps & cloud: Docker, Kubernetes, OpenShift, GitLab CI/CD, AWS (EC2, ECS, Amplify).
+- Data ingestion / scraping: Scrapy, Playwright, Crawl4AI, OCR. Frontend: Next.js, React, React Native, TailwindCSS. Computer vision: OpenCV.
+- Leadership: led an AI team of 5 and a data engineering team of up to 10 at TMA Solutions; owns system architecture and technical solution planning; mentors engineers.
 
 ## Experience
 
-- UBS & Credit Suisse — Backend Developer (via TMA Solutions), 2022–2024. Built "Superfly" (centralized collection of stock, bond and mutual-fund data from VDPS, Bloomberg, Fundlab; Kotlin, HTTP4K, MongoDB, Elasticsearch, Kafka, Docker, OpenShift) and "Rainbow" (bond data processing, classification and pricing; Kotlin, C#, Quarkus, .NET, MSSQL).
-- SUMVIET — Backend Developer, 2021–2022. Built a pawn-service platform (valuation, order tracking, liquidation) with TypeScript, Node.js, Express, Firebase, MongoDB.
-- Awards: Star Performer (Team) at Credit Suisse Q4 2022; Star Performer (Individual) at UBS Q1 2024.
-- Education: Ho Chi Minh City University of Technology and Education — Software Technology.
+- Kafi Securities (Chứng Khoán Kafi) — AI Engineer (May 2026 – Present). Designs and builds production AI & LLM systems for the securities and financial-services domain. Ho Chi Minh City, Vietnam.
+- TMA Solutions — Solution Center — Software Engineering Team Lead (November 2021 – May 2026, 4 yrs 7 mos). Led an AI team of 5 engineers and a data engineering team of up to 10, delivering AI-driven analytics platforms; owned architecture and technical solution planning; coordinated backend, data engineering and product teams. Earlier, as a software engineer at TMA, delivered work for global-bank clients: Credit Suisse (Software Developer, March 2022 – June 2025) — financial analytics backend and pricing pipelines, GitLab → OpenShift CI/CD; and UBS (Software Engineer, June 2023 – June 2025, remote) — scalable APIs and data services over large financial datasets. Awards: Star Performer Team Award 2022; Star Performer Individual Award 2024.
+- SUMVIET — Back End Developer (March 2021 – September 2021). Backend for a pawn-loan management platform (Node.js, TypeScript, Express, Firebase).
+- Education: Ho Chi Minh City University of Technology and Education — Bachelor of Software Engineering, graduated December 2022.
 
 ## Open-source projects
 
-- [PerfectRAG](https://github.com/Caoquyen1913/perfectrag): A RAG (Retrieval-Augmented Generation) scaffolder and embedded Python library (Apache-2.0). Generates a complete, production-ready RAG stack with hardware detection (CPU/GPU/Apple Silicon, VRAM tiers), an interactive use-case wizard (Q&A, GraphRAG, agents, code intelligence), seven configurable RAG backbones (RAGFlow, LightRAG, Dify, R2R, Onyx, and others), advanced retrieval techniques (contextual retrieval, query expansion, corrective RAG), an extensible decorator system (@inject, @tool, @transform, @skill), MCP server support, and multiple deployment options (Docker, Helm, Fly.io, Railway). Built with Python, FastAPI, Qdrant, Ollama and a Next.js UI. Tagline: "Built for people who want a working RAG stack, not a weekend of YAML."
-- [AI Outsourcing Studio](https://github.com/Caoquyen1913/ai-outsourcing-studio): A Claude Code extension (JavaScript, Node.js ≥18, distributed via npm) that simulates a full software company with nine specialized AI subagents — CEO, BA/PO, Designer, CTO, DBA, Ops, Developer, QA and Devil's Advocate. From a one-line idea, the agents autonomously design, build, test and ship a working web application, with dashboard commands (/aos:board, /aos:tasks, /aos:standup), mandatory debate cycles and bug-loop verification before shipping.
+- [PerfectRAG](https://github.com/Caoquyen1913/perfectrag): A RAG (Retrieval-Augmented Generation) scaffolder and Python library (Apache-2.0) that generates a complete, production-ready RAG stack with hardware detection (CPU/GPU/Apple Silicon), an interactive use-case wizard, seven configurable RAG backbones (RAGFlow, LightRAG, Dify, R2R, Onyx, and others), advanced retrieval (contextual retrieval, query expansion, corrective RAG), an extensible decorator system, MCP server support, and multiple deployment options. Built with Python, FastAPI, Qdrant, Ollama and a Next.js UI. Tagline: "Built for people who want a working RAG stack, not a weekend of YAML."
+- [AI Outsourcing Studio](https://github.com/Caoquyen1913/ai-outsourcing-studio): A Claude Code extension (JavaScript, Node.js ≥18, distributed via npm) that simulates a full software company with nine specialized AI subagents — CEO, PO, Designer, CTO, DBA, Ops, Developer, QA and Devil's Advocate — which autonomously design, build, test and ship a working web app from a one-line idea, with debate cycles and bug-loop verification.
 
-## Featured professional projects
+## Selected professional projects
 
-- Multi-tenant GenAI Platform: AI platform supporting the full software-development lifecycle — API integration, client-specific knowledge bases, custom embeddings, optional model integration (OpenAI, Llama 2, Mistral). Python, LangChain, FastAPI, Milvus, Ollama.
-- PCN System: DDI contractor-management platform integrating BlueCat, with Natural Language → JSON conversion and AI-driven workflow suggestions; TORUS, ClearSky, PowerDNS.
-- AI Insight Generation: Knowledge-graph and multi-agent system using R-GCN, DistMult, LangGraph and Trino.
-- eKYC Authentication: Automated identity verification from CCCD/ID cards (Python, FastAPI, OpenCV).
+- AI-Powered Car Auction Data Platform (AI Software Engineer, team of 4, 2025–present): End-to-end platform aggregating and analyzing luxury car-auction data (Bring a Trailer, Cars & Bids, eBay). Resilient scraping (Scrapy/Playwright/Crawl4AI), LLM data normalization, an LLM + SQL tool-calling chat for real-time market insights, and an AutoGluon pricing microservice. Python, Flask, PostgreSQL, Next.js, Gemini, DeepSeek, AWS (EC2/ECS/Amplify).
+- AI-Powered Insights Generation Platform (Team Lead, team of 7, 2025–present): LLM analytics platform unifying multi-source data into a centralized metadata layer; LangGraph agent workflows (data understanding → table selection → query generation → insight synthesis); Trino distributed query; document ingestion + embedding. Python, LangGraph, Trino, Qdrant, DuckDB, RAG, FastAPI, Kubernetes.
+- Document Structuring Service (Team Lead, team of 7, 2025–present): Converts unstructured files (PDF, DOCX, CSV, Markdown) into structured, queryable data via Docling parsing and LLM extraction (LiteLLM). Python, FastAPI, PostgreSQL, Kubernetes.
+- Big Data Processing Platform / MVP (Data Engineer, solo, 2024): End-to-end big-data platform processing up to 500M records. Spark, Trino, Hive, NiFi, MinIO, PostgreSQL, Superset, Docker.
+- Multi-tenant GenAI Platform (AI Engineer, team of 4, 2024): Multi-tenant GenAI platform for AI-assisted SDLC automation; multi-LLM (OpenAI, Llama 2, Mistral), RAG with Milvus. Python, LangChain, FastAPI.
+- Financial Data Aggregation Platform (Software Engineer, team of 15, 2022–2025): Centralized financial-data platform aggregating bond, equity, fund and index data from FundLab, VDPS, Bloomberg. Kotlin, HTTP4K, Kafka, MongoDB, Elasticsearch, OpenShift.
+- Bond Analytics System (Software Engineer, solo, 2022–2024): Bond analytics for banking; led migration from .NET to Java (Spring Boot); Kafka pricing pipelines; GitLab → OpenShift CI/CD. Java, C#, Spring Boot, .NET, MSSQL.
+- SUMVET Pawn Service Platform (2021–2022): Backend for pawn-loan management. Node.js, TypeScript, Express, Firebase.
+- eKYC User Authentication System (2022): AI-based identity verification with computer vision. Python, FastAPI, OpenCV.
 
 ## Pages
 

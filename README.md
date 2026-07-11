@@ -42,7 +42,7 @@ portfolio/
 │  ├─ js/main.js           # nav, reveal-on-scroll, year (optional)
 │  ├─ img/favicon.svg
 │  ├─ img/og-image.svg     # 1200×630 social preview
-│  └─ Kawin-Tran-Cao-Quyen-Resume.pdf
+│  └─ TranCaoQuyen-Engineer.pdf
 └─ .github/workflows/deploy.yml
 ```
 

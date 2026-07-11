@@ -26,24 +26,39 @@
     });
   }
 
-  // Reveal on scroll
-  var els = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (e) {
-          if (e.isIntersecting) {
-            e.target.classList.add("in");
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.05 }
-    );
-    els.forEach(function (el) { io.observe(el); });
-  } else {
-    els.forEach(function (el) { el.classList.add("in"); });
+  // Reveal on scroll (single elements + cascading groups).
+  // Belt-and-suspenders: IntersectionObserver for the nice early trigger,
+  // plus a scroll/resize failsafe so NO scroll method (wheel, keyboard,
+  // Page Down, deep-link jump, programmatic) can ever leave content hidden.
+  var els = [].slice.call(document.querySelectorAll(".reveal, .reveal-group"));
+  function revealVisible() {
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    for (var i = els.length - 1; i >= 0; i--) {
+      var el = els[i];
+      var r = el.getBoundingClientRect();
+      if (r.top < vh * 0.92 && r.bottom > 0 || r.bottom <= 0) {
+        el.classList.add("in");
+        els.splice(i, 1); // reveal once, then stop tracking
+      }
+    }
   }
+  var ticking = false;
+  function onReveal() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () { revealVisible(); ticking = false; });
+  }
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.04 });
+    els.forEach(function (el) { io.observe(el); });
+  }
+  window.addEventListener("scroll", onReveal, { passive: true });
+  window.addEventListener("resize", onReveal, { passive: true });
+  onReveal(); // initial pass covers anything already in/above the viewport
 
   // Current year
   var y = document.getElementById("year");
